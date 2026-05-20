@@ -5,47 +5,57 @@ import { Phone, Mail, Download, Calendar } from 'lucide-react';
 export default function BantayehuPortfolio() {
   return (
     <div className="min-h-screen bg-gray-950 text-gray-100">
-      {/* Navbar */}
+      {/* Navbar - Better Mobile Support */}
       <nav className="fixed top-0 w-full bg-gray-900/95 backdrop-blur-md z-50 border-b border-gray-800">
-        <div className="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
-          <div className="flex items-center gap-4">
-            <div className="w-12 h-12 bg-gradient-to-br from-orange-500 to-amber-500 rounded-2xl flex items-center justify-center text-2xl font-bold">BM</div>
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center">
+          <div className="flex items-center gap-3">
+            <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-orange-500 to-amber-500 rounded-2xl flex items-center justify-center text-2xl font-bold">BM</div>
             <div>
-              <h1 className="text-2xl font-bold text-orange-500">Bantayehu Mandefro</h1>
-              <p className="text-sm text-gray-400 -mt-1">Senior Software Engineer</p>
+              <h1 className="text-xl sm:text-2xl font-bold text-orange-500">Bantayehu Mandefro</h1>
+              <p className="text-xs sm:text-sm text-gray-400 -mt-1">Senior Software Engineer</p>
             </div>
           </div>
 
-          <div className="flex items-center gap-6">
+          <div className="flex items-center gap-3 sm:gap-6">
             <a href="#about" className="hover:text-orange-500 hidden md:block">About</a>
             <a href="#experience" className="hover:text-orange-500 hidden md:block">Experience</a>
             <a href="#projects" className="hover:text-orange-500 hidden md:block">Projects</a>
             <a href="#skills" className="hover:text-orange-500 hidden md:block">Skills</a>
             <a href="#contact" className="hover:text-orange-500 hidden md:block">Contact</a>
 
-            <a href="tel:+251941513286" className="bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded-2xl font-medium flex items-center gap-2">
-              <Phone size={18} /> Contact Me
+            {/* Download CV Button */}
+            <a 
+              href="/Bantayehu-CV.pdf" 
+              download 
+              className="flex items-center gap-2 bg-gray-800 hover:bg-gray-700 px-4 sm:px-5 py-2.5 rounded-2xl text-sm font-medium"
+            >
+              <Download size={18} /> CV
+            </a>
+
+            <a 
+              href="tel:+251941513286" 
+              className="bg-orange-500 hover:bg-orange-600 px-5 sm:px-6 py-2.5 sm:py-3 rounded-2xl font-medium flex items-center gap-2 text-sm sm:text-base"
+            >
+              <Phone size={18} /> Call
             </a>
           </div>
         </div>
       </nav>
 
-      {/* Hero */}
-      <section className="pt-28 pb-20 bg-gradient-to-br from-gray-900 to-black">
-        <div className="max-w-6xl mx-auto px-6 text-center">
-          <h2 className="text-5xl md:text-7xl font-bold mb-6">Bantayehu Mandefro</h2>
-          <p className="text-3xl text-orange-500 mb-6">Senior Software Engineer</p>
-          <p className="max-w-3xl mx-auto text-lg text-gray-300">
-            Skilled Software Engineer with extensive experience in API development, system integration, and fintech solutions.
-          </p>
-        </div>
+      {/* Hero - Better Mobile Padding */}
+      <section className="pt-24 pb-16 md:pt-32 md:pb-24 text-center bg-gradient-to-br from-gray-900 to-black px-4">
+        <h2 className="text-4xl sm:text-5xl md:text-7xl font-bold mb-6">Bantayehu Mandefro</h2>
+        <p className="text-xl sm:text-2xl md:text-3xl text-orange-500 mb-6">Senior Software Engineer</p>
+        <p className="max-w-3xl mx-auto text-base sm:text-lg text-gray-300 px-4">
+          Skilled Software Engineer with extensive experience in API development, system integration, and fintech solutions.
+        </p>
       </section>
 
       {/* About / Professional Profile */}
-      <section id="about" className="py-20">
-        <div className="max-w-5xl mx-auto px-6">
-          <h3 className="text-4xl font-bold mb-8 text-center">Professional Profile</h3>
-          <div className="card text-lg leading-relaxed">
+      <section id="about" className="py-16 md:py-20 px-4">
+        <div className="max-w-5xl mx-auto">
+          <h3 className="text-3xl md:text-4xl font-bold mb-8 text-center">Professional Profile</h3>
+          <div className="card text-base md:text-lg leading-relaxed">
             I am a skilled Software Engineer with extensive experience in API development, system integration, 
             plugin development, mobile App development and web development. I have proven ability to lead 
             and implement complex solutions, particularly within the banking and financial technology sectors. 
@@ -56,49 +66,49 @@ export default function BantayehuPortfolio() {
       </section>
 
       {/* Experience */}
-      <section id="experience" className="py-20 bg-gray-900">
-        <div className="max-w-5xl mx-auto px-6">
-          <h3 className="text-4xl font-bold mb-12 text-center">Professional Experience</h3>
+      <section id="experience" className="py-16 md:py-20 bg-gray-900 px-4">
+        <div className="max-w-5xl mx-auto">
+          <h3 className="text-3xl md:text-4xl font-bold mb-12 text-center">Professional Experience</h3>
 
-          {/* Awash Bank */}
-          <div className="card mb-12">
-            <div className="flex justify-between items-start mb-6">
-              <div>
-                <h4 className="text-2xl font-bold">Software Engineer</h4>
-                <p className="text-orange-500">Awash Bank</p>
+          <div className="space-y-10">
+            <div className="card">
+              <div className="flex flex-col md:flex-row justify-between mb-6">
+                <div>
+                  <h4 className="text-xl md:text-2xl font-bold">Software Engineer</h4>
+                  <p className="text-orange-500">Awash Bank</p>
+                </div>
+                <p className="text-gray-400">August 2022 – Present</p>
               </div>
-              <p className="text-gray-400">August 2022 – Present</p>
+              <ul className="space-y-3 text-gray-300 text-sm md:text-base">
+                <li>• Lead API development and integration projects to enhance banking services and fintech partnerships.</li>
+                <li>• Develop complex system like payment portal system and plugin development.</li>
+                <li>• Successfully integrated several platforms with Awash Core banking system and Awash Birr Pro.</li>
+                <li>• Built a Flutter-based mobile application for commerce, banking service and supply chain financing.</li>
+              </ul>
             </div>
-            <ul className="space-y-4 text-gray-300">
-              <li>• Lead API development and integration projects to enhance banking services and fintech partnerships.</li>
-              <li>• Develop complex system like payment portal system and plugin development.</li>
-              <li>• Successfully integrated several platforms with Awash Core banking system and Awash Birr Pro.</li>
-              <li>• Built a Flutter-based mobile application for commerce, banking service and supply chain financing.</li>
-            </ul>
-          </div>
 
-          {/* CNET */}
-          <div className="card">
-            <div className="flex justify-between items-start mb-6">
-              <div>
-                <h4 className="text-2xl font-bold">System Administrator</h4>
-                <p className="text-orange-500">CNET Software Technology</p>
+            <div className="card">
+              <div className="flex flex-col md:flex-row justify-between mb-6">
+                <div>
+                  <h4 className="text-xl md:text-2xl font-bold">System Administrator</h4>
+                  <p className="text-orange-500">CNET Software Technology</p>
+                </div>
+                <p className="text-gray-400">September 2021 – August 2022</p>
               </div>
-              <p className="text-gray-400">September 2021 – August 2022</p>
+              <ul className="space-y-3 text-gray-300 text-sm md:text-base">
+                <li>• Managed ERP system administration and provided end-to-end support for enterprise software solutions.</li>
+                <li>• Configured and maintained network infrastructure, including switches, routers, and modems.</li>
+                <li>• Administered server systems and managed database configurations to ensure optimal performance and uptime.</li>
+              </ul>
             </div>
-            <ul className="space-y-3 text-gray-300">
-              <li>• Managed ERP system administration and provided end-to-end support for enterprise software solutions.</li>
-              <li>• Configured and maintained network infrastructure, including switches, routers, and modems.</li>
-              <li>• Administered server systems and managed database configurations to ensure optimal performance and uptime.</li>
-            </ul>
           </div>
         </div>
       </section>
 
       {/* Projects & Integrations */}
-      <section id="projects" className="py-20">
-        <div className="max-w-5xl mx-auto px-6">
-          <h3 className="text-4xl font-bold mb-12 text-center">Core System Projects & Integrations</h3>
+      <section id="projects" className="py-16 md:py-20 px-4">
+        <div className="max-w-5xl mx-auto">
+          <h3 className="text-3xl md:text-4xl font-bold mb-12 text-center">Core System Projects & Integrations</h3>
 
           <div className="space-y-10">
             <div className="card">
@@ -138,7 +148,7 @@ export default function BantayehuPortfolio() {
 
           <div className="mt-16">
             <h4 className="text-2xl font-bold mb-6 text-center">Third-Party System Integrations</h4>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-gray-300">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-gray-300 text-sm">
               <p>• Dangote Cement Integration</p>
               <p>• Wallet Microfinance Integration</p>
               <p>• eQUB Microfinance Integration</p>
@@ -160,9 +170,9 @@ export default function BantayehuPortfolio() {
       </section>
 
       {/* Skills */}
-      <section id="skills" className="py-20 bg-gray-900">
-        <div className="max-w-6xl mx-auto px-6">
-          <h3 className="text-4xl font-bold mb-12 text-center">Key Skills</h3>
+      <section id="skills" className="py-16 md:py-20 bg-gray-900 px-4">
+        <div className="max-w-6xl mx-auto">
+          <h3 className="text-3xl md:text-4xl font-bold mb-12 text-center">Key Skills</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="card">
               <h4 className="font-bold mb-4">Software Development</h4>
@@ -193,9 +203,9 @@ export default function BantayehuPortfolio() {
       </section>
 
       {/* Education */}
-      <section className="py-20">
-        <div className="max-w-6xl mx-auto px-6 text-center">
-          <h3 className="text-4xl font-bold mb-8">Education</h3>
+      <section className="py-16 md:py-20 px-4">
+        <div className="max-w-6xl mx-auto text-center">
+          <h3 className="text-3xl md:text-4xl font-bold mb-8">Education</h3>
           <div className="card inline-block max-w-2xl">
             <h4 className="text-2xl font-bold">Bachelor of Science (BSc) in Software Engineering</h4>
             <p className="text-orange-500 mt-3">Adigrat University</p>
@@ -205,15 +215,15 @@ export default function BantayehuPortfolio() {
       </section>
 
       {/* Contact */}
-      <section id="contact" className="py-20 bg-gray-900">
-        <div className="max-w-4xl mx-auto px-6 text-center">
-          <h3 className="text-4xl font-bold mb-10">Get In Touch</h3>
-          <div className="grid md:grid-cols-2 gap-8">
-            <a href="mailto:bantayehuman@gmail.com" className="card p-10 hover:border-orange-500 flex flex-col items-center gap-4">
+      <section id="contact" className="py-16 md:py-20 bg-gray-900 px-4">
+        <div className="max-w-4xl mx-auto text-center">
+          <h3 className="text-3xl md:text-4xl font-bold mb-10">Get In Touch</h3>
+          <div className="grid md:grid-cols-2 gap-6">
+            <a href="mailto:bantayehuman@gmail.com" className="card p-8 hover:border-orange-500 flex flex-col items-center gap-4">
               <Mail size={40} className="text-orange-500" />
               <p>bantayehuman@gmail.com</p>
             </a>
-            <a href="tel:+251941513286" className="card p-10 hover:border-orange-500 flex flex-col items-center gap-4">
+            <a href="tel:+251941513286" className="card p-8 hover:border-orange-500 flex flex-col items-center gap-4">
               <Phone size={40} className="text-orange-500" />
               <p>+251 941 513 286</p>
             </a>
